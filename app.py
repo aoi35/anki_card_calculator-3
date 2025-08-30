@@ -12,7 +12,7 @@ def time_to_hours(time_str):
 
 # ===== Calculate new Anki cards (Improved and more intuitive logic) =====
 def calculate_new_cards(input_hours, anki_hours, total_cards, due_cards, input_part, anki_part,
-                        safe_min=10, safe_max=300):
+                        safe_min=10, safe_max=9999):
     """
     Calculates the ideal number of new Anki cards based on a more intuitive logic
     that removes the arbitrary 6-hour standard for input time.
